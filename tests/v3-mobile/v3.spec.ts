@@ -3,7 +3,10 @@ const password='V3-fixture-only9!Example',origin='http://127.0.0.1:3200';
 async function login(page:any,role='admin'){const r=await page.request.post('/api/auth/login',{headers:{Origin:origin},data:{email:'v3-'+role+'@example.invalid',password}});expect(r.ok()).toBeTruthy();}
 test('administrator can learn freely, save one canonical record, review early, refresh and sign back in',async({page})=>{
  await page.addInitScript(()=>{const w=window as any;w.__v3Calls=[];w.__v3Utterances=[];w.__v3Cancels=0;class Utterance{text:string;constructor(text:string){this.text=text;}}Object.defineProperty(w,'SpeechSynthesisUtterance',{configurable:true,value:Utterance});Object.defineProperty(w,'speechSynthesis',{configurable:true,value:{getVoices:()=>[{lang:'en-GB',name:'British',localService:true},{lang:'en-US',name:'US online',localService:false}],paused:false,addEventListener(){},cancel(){w.__v3Cancels++;},speak(u:any){w.__v3Utterances.push(u);w.__v3Calls.push({text:u.text,rate:u.rate,lang:u.lang,voice:u.voice?.lang});u.onstart?.();}}});});
- await login(page);await page.goto('/v3');await expect(page.getByRole('heading',{name:/先能表达/})).toBeVisible();
+ await login(page);await page.goto('/v3');await expect(page.getByRole('heading',{name:/从一句简单英语/})).toBeVisible();
+ await expect(page.locator('.home-options a')).toHaveCount(2);await expect(page.getByRole('navigation',{name:'自主学习'}).getByRole('link')).toHaveCount(4);
+ for(const width of [360,390,430]){await page.setViewportSize({width,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();}
+ await page.getByRole('button',{name:'第2阶段 · 会交流',exact:true}).click();await page.getByRole('link',{name:'单词学习',exact:true}).click();await expect(page.getByRole('button',{name:'第2阶段 · 会交流',exact:true})).toHaveAttribute('aria-pressed','true');await page.getByRole('link',{name:'学习首页',exact:true}).click();
  await page.getByRole('link',{name:/继续上次学习/}).click();await expect(page.locator('.lesson-copy')).toHaveCount(0);
  await page.getByRole('button',{name:'正常播放',exact:true}).first().click();expect(await page.evaluate(()=>(window as any).__v3Calls.at(-1).voice)).toBe('en-GB');
  await page.getByRole('button',{name:'慢速播放',exact:true}).first().click();expect(await page.evaluate(()=>(window as any).__v3Calls.at(-1).rate)).toBe(.55);
