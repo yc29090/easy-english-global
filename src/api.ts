@@ -1,3 +1,4 @@
+import {authorizeV3,type V3Access} from './v3/access.ts';
 import {ogden} from './ogden.ts';
 import {learningV2} from './learning-v2.ts';
 import {gmailAdmin,type GmailConfig} from './gmail.ts';
@@ -6,7 +7,7 @@ import type {DB} from './db.ts';
 import {reviewSchedule} from './review.ts';
 import {dialogues} from './dialogues.ts';
 import {token,digest,hashPassword,verifyPassword,member,publicUser,HttpError,requireValue,email,password,days} from './security.ts';
-export type Context={db:DB;ogdenPreview?:boolean;gmailConfig?:GmailConfig;query?:URLSearchParams;method:string;path:string;body:any;session?:string;ip:string;sendReset:(email:string,url:string)=>Promise<void>;appUrl:string;mock:boolean;manualPayment?:boolean;passwordResetEnabled?:boolean;onMailError?:()=>void;notifyOrder?:(order:{id:string;email:string;method:string})=>Promise<void>};
+export type Context={v3Access?:V3Access;db:DB;ogdenPreview?:boolean;gmailConfig?:GmailConfig;query?:URLSearchParams;method:string;path:string;body:any;session?:string;ip:string;sendReset:(email:string,url:string)=>Promise<void>;appUrl:string;mock:boolean;manualPayment?:boolean;passwordResetEnabled?:boolean;onMailError?:()=>void;notifyOrder?:(order:{id:string;email:string;method:string})=>Promise<void>};
 export async function api(c:Context):Promise<any>{
  const {db,method,path,body:b}=c;
  const one=async(sql:string,v:any[]=[])=> (await db.query(sql,v)).rows[0];
@@ -34,7 +35,7 @@ export async function api(c:Context):Promise<any>{
   const counts=(await db.query('SELECT kind,count(*)::int AS count FROM materials GROUP BY kind')).rows;
   const curriculumDialogues=(await db.query('SELECT * FROM curriculum_dialogues WHERE is_free=true OR $1::boolean ORDER BY difficulty,sort_order,id',[!!full])).rows;
   const dialogueCounts=(await db.query('SELECT scene_id,count(*)::int AS count FROM curriculum_dialogues GROUP BY scene_id')).rows;
-  return {features:{manualPayment:c.manualPayment===true,mockCheckout:c.mock,passwordReset:c.passwordResetEnabled!==false},dialogues:[...curriculumDialogues,...dialogues],dialogueCounts,counts,scenes:(await db.query('SELECT * FROM scenes ORDER BY difficulty,sort_order,id')).rows,materials:(await db.query(`SELECT * FROM materials WHERE is_free=true OR $1::boolean ORDER BY CASE kind WHEN 'word' THEN 0 ELSE 1 END,difficulty,sort_order,id`,[!!full])).rows,locked:!full};
+  return {features:{...(c.v3Access==='public'?{officialVersion:'3'}:{}),manualPayment:c.manualPayment===true,mockCheckout:c.mock,passwordReset:c.passwordResetEnabled!==false},dialogues:[...curriculumDialogues,...dialogues],dialogueCounts,counts,scenes:(await db.query('SELECT * FROM scenes ORDER BY difficulty,sort_order,id')).rows,materials:(await db.query(`SELECT * FROM materials WHERE is_free=true OR $1::boolean ORDER BY CASE kind WHEN 'word' THEN 0 ELSE 1 END,difficulty,sort_order,id`,[!!full])).rows,locked:!full};
  }
  if(method==='POST'&&path==='/api/auth/register'){
   await limit('auth',20);const address=email(b.email), hash=await hashPassword(password(b.password));
@@ -66,6 +67,7 @@ export async function api(c:Context):Promise<any>{
   return transaction(async()=>{await db.query('UPDATE users SET password_hash=$1,must_change_password=false WHERE id=$2',[hash,u.id]);await db.query('DELETE FROM sessions WHERE user_id=$1',[u.id]);await db.query('DELETE FROM password_resets WHERE user_id=$1',[u.id]);return {logout:true};});
  }
  if(u.must_change_password)throw new HttpError(403,'Change your temporary password first');
+ if(path==='/api/v3'||path.startsWith('/api/v3/')){authorizeV3(u,c.v3Access);return (await import('./v3/api.ts')).learningV3({db,user:u,access:c.v3Access,method,path,body:b,query:c.query});}
  if(path.startsWith('/api/ogden/')){if(c.ogdenPreview!==true&&!member(u))throw new HttpError(403,'现有会员可使用2.0，无额外收费');return ogden({db,userId:u.id,method,path,body:b,user:u,query:c.query,preview:c.ogdenPreview===true});}
  if(path.startsWith('/api/learning-v2/'))return learningV2({db,user:u,method,path,body:b,query:c.query||new URLSearchParams()});
  if(method==='GET'&&path==='/api/progress')return {progress:(await db.query('SELECT * FROM progress WHERE user_id=$1',[u.id])).rows};

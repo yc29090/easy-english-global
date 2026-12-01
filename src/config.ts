@@ -1,5 +1,6 @@
+import {v3Access,type V3Access} from './v3/access.ts';
 import type {GmailConfig} from './gmail.ts';
-export type RuntimeConfig={production:boolean;appUrl:string;port:number;mockCheckout:boolean;manualPayment?:boolean;mailProvider:'disabled'|'resend'|'smtp'|'gmail';gmail?:GmailConfig;mailFrom:string;resendKey?:string;smtp?:{host:string;port:number;user:string;pass:string}};
+export type RuntimeConfig={v3Access?:V3Access;production:boolean;appUrl:string;port:number;mockCheckout:boolean;manualPayment?:boolean;mailProvider:'disabled'|'resend'|'smtp'|'gmail';gmail?:GmailConfig;mailFrom:string;resendKey?:string;smtp?:{host:string;port:number;user:string;pass:string}};
 type Env=Record<string,string|undefined>;
 export class ConfigError extends Error {
  variable:string;
@@ -44,7 +45,7 @@ export function loadConfig(env:Env=process.env):RuntimeConfig{
   if(!env.SMTP_USER||!env.SMTP_PASS)fail('SMTP_USER/SMTP_PASS');
   smtp={host:env.SMTP_HOST,port:smtpPort,user:env.SMTP_USER,pass:env.SMTP_PASS};
  }
- return {production,appUrl,port,manualPayment,gmail,mockCheckout:!production&&env.ALLOW_MOCK_CHECKOUT==='true',mailProvider:mailProvider as RuntimeConfig['mailProvider'],mailFrom,resendKey:env.RESEND_API_KEY,smtp};
+ return {v3Access:v3Access(env),production,appUrl,port,manualPayment,gmail,mockCheckout:!production&&env.ALLOW_MOCK_CHECKOUT==='true',mailProvider:mailProvider as RuntimeConfig['mailProvider'],mailFrom,resendKey:env.RESEND_API_KEY,smtp};
 }
 export function databaseOptions(env:Env=process.env){
  const value=env.DATABASE_URL;if(!value)fail('DATABASE_URL');

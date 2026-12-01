@@ -27,6 +27,7 @@ jobs:
       - name: Record audited dependency lock checksum
         run: sha256sum package-lock.json
       - run: npm run content:validate
+      - run: npm run v3:validate
       - run: npm run ogden:validate
       - run: npm run ogden:final-audit
       - run: npm run ogden:coverage
@@ -83,6 +84,10 @@ jobs:
       - run: npx playwright install --with-deps chromium webkit
       - run: npm run test:mobile
       - run: npm run test:ogden:mobile
+      - name: Verify isolated V3 administrator preview on Android and iPhone
+        run: npm run test:v3:mobile
+        env:
+          DATABASE_URL: ''
       - uses: actions/upload-artifact@v4
         if: always()
         with:

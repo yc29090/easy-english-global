@@ -1,0 +1,25 @@
+import {test,expect} from '@playwright/test';
+const password='V3-fixture-only9!Example',origin='http://127.0.0.1:3200';
+async function login(page:any,role='admin'){const r=await page.request.post('/api/auth/login',{headers:{Origin:origin},data:{email:'v3-'+role+'@example.invalid',password}});expect(r.ok()).toBeTruthy();}
+test('administrator can learn freely, save one canonical record, review early, refresh and sign back in',async({page})=>{
+ await page.addInitScript(()=>{const w=window as any;w.__v3Calls=[];class Utterance{text:string;constructor(text:string){this.text=text;}}Object.defineProperty(w,'SpeechSynthesisUtterance',{configurable:true,value:Utterance});Object.defineProperty(w,'speechSynthesis',{configurable:true,value:{getVoices:()=>[{lang:'en-GB',name:'British',localService:true},{lang:'en-US',name:'US online',localService:false}],paused:false,addEventListener(){},cancel(){},speak(u:any){w.__v3Calls.push({text:u.text,rate:u.rate,lang:u.lang,voice:u.voice?.lang});u.onstart?.();}}});});
+ await login(page);await page.goto('/v3');await expect(page.getByRole('heading',{name:/先能表达/})).toBeVisible();
+ await page.getByRole('link',{name:/继续上次学习/}).click();await expect(page.locator('.lesson-copy')).toHaveCount(0);
+ await page.getByRole('button',{name:'正常播放',exact:true}).first().click();expect(await page.evaluate(()=>(window as any).__v3Calls.at(-1).voice)).toBe('en-US');
+ await page.getByRole('button',{name:'慢速播放',exact:true}).first().click();expect(await page.evaluate(()=>(window as any).__v3Calls.at(-1).rate)).toBe(.55);
+ await page.getByRole('button',{name:'显示中文意思'}).click();await expect(page.locator('.lesson-copy[lang="zh-CN"]')).toContainText('水');await page.getByRole('button',{name:'显示英文参考'}).click();await expect(page.locator('.lesson-copy[lang="en"]')).toHaveText('water');await page.locator('.word-gloss').first().click();await expect(page.locator('#message')).toContainText('水');
+ for(const name of ['我听懂了','我明白意思','我已跟读','我能自己说']){await page.getByRole('button',{name,exact:true}).click();await expect(page.locator('#message')).toContainText('已保存');}
+ await expect(page.locator('[data-progress-label]')).toContainText('已掌握');await page.reload();await expect(page.locator('[data-progress-label]')).toContainText('已掌握');
+ await page.goto('/v3#lesson/v3-e-water');await page.getByRole('button',{name:'还不会说',exact:true}).click();await expect(page.locator('#message')).toContainText('已保存');await expect(page.locator('[data-progress-label]')).toContainText('待复习');
+ await page.getByRole('link',{name:'复习中心',exact:true}).click();await expect(page.locator('.catalog')).toContainText('我想要水');await page.getByRole('link',{name:'主动提前复习全部已学'}).click();await expect(page.locator('.catalog article')).toHaveCount(2);
+ await page.goto('/v3#lesson/v3-s-restaurant');await expect(page.locator('.turn')).toHaveCount(4);await page.locator('.turn details summary').first().click();await expect(page.locator('.turn').first()).toContainText('I want water.');
+ await page.getByRole('link',{name:'查看词义、关联和已保存进度'}).first().click();await expect(page.locator('[data-progress-label]')).toContainText('待复习');
+ const progress=await(await page.request.get('/api/v3/progress')).json();expect(progress.progress.filter((r:any)=>r.item_id==='v3-e-water')).toHaveLength(1);expect((await(await page.request.get('/api/progress')).json()).progress).toHaveLength(0);
+ await page.request.post('/api/auth/logout',{headers:{Origin:origin,'Content-Type':'application/json'},data:{}});await login(page);await page.goto('/v3#lesson/v3-e-water');await expect(page.locator('[data-progress-label]')).toContainText('待复习');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
+});
+test('anonymous and normal users cannot load V3 HTML, assets or APIs',async({page})=>{
+ for(const path of ['/v3','/v3/app.js','/v3/styles.css','/v3/speech.js','/api/v3/catalog','/api/v3/progress'])expect((await page.request.get(path)).status()).toBe(401);
+ await login(page,'user');for(const path of ['/v3','/v3/app.js','/v3/styles.css','/v3/speech.js','/api/v3/catalog','/api/v3/access'])expect((await page.request.get(path)).status()).toBe(403);
+ expect((await page.request.post('/api/v3/attempts',{headers:{Origin:origin},data:{role:'admin',item_id:'v3-e-water',mode:'express',succeeded:true,request_id:crypto.randomUUID()}})).status()).toBe(403);
+});
