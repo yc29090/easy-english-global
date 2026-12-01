@@ -1,0 +1,5903 @@
+{
+  "version": "v3-communicate-first-1",
+  "title": "简单英语3.0 · 先能表达",
+  "slogan": "Learn to communicate first. Improve step by step.",
+  "publication": "admin-test-only",
+  "review": {
+    "reviewer": "developer-language-review",
+    "status": "self-reviewed; owner teaching acceptance pending",
+    "criteria": [
+      "日常需求优先，未声称词频排名",
+      "逐条检查自然程度和中文意义",
+      "先短后长，保留必要语法",
+      "明确使用语境",
+      "关联已有词义及场景"
+    ]
+  },
+  "items": [
+    {
+      "id": "v3-w-water",
+      "kind": "word",
+      "english": "water",
+      "chinese": "水",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-water"
+      ]
+    },
+    {
+      "id": "v3-w-food",
+      "kind": "word",
+      "english": "food",
+      "chinese": "食物",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-food"
+      ]
+    },
+    {
+      "id": "v3-w-help",
+      "kind": "word",
+      "english": "help",
+      "chinese": "帮助",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-help",
+        "v3-e-canhelp"
+      ]
+    },
+    {
+      "id": "v3-w-go",
+      "kind": "word",
+      "english": "go",
+      "chinese": "去；走",
+      "stage": 1,
+      "free": true,
+      "forms": [
+        "going",
+        "went",
+        "gone"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-go",
+        "v3-e-going"
+      ]
+    },
+    {
+      "id": "v3-w-come",
+      "kind": "word",
+      "english": "come",
+      "chinese": "来",
+      "stage": 1,
+      "free": true,
+      "forms": [
+        "comes",
+        "coming",
+        "came"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-follow",
+      "kind": "word",
+      "english": "follow",
+      "chinese": "跟随",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-follow"
+      ]
+    },
+    {
+      "id": "v3-w-know",
+      "kind": "word",
+      "english": "know",
+      "chinese": "知道",
+      "stage": 1,
+      "free": false,
+      "forms": [
+        "knows",
+        "knew",
+        "known"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-unknown"
+      ]
+    },
+    {
+      "id": "v3-w-hotel",
+      "kind": "word",
+      "english": "hotel",
+      "chinese": "酒店",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-hotel"
+      ]
+    },
+    {
+      "id": "v3-w-room",
+      "kind": "word",
+      "english": "room",
+      "chinese": "房间",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-room"
+      ]
+    },
+    {
+      "id": "v3-w-ticket",
+      "kind": "word",
+      "english": "ticket",
+      "chinese": "票",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-ticket"
+      ]
+    },
+    {
+      "id": "v3-w-airport",
+      "kind": "word",
+      "english": "airport",
+      "chinese": "机场",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-airport"
+      ]
+    },
+    {
+      "id": "v3-w-menu",
+      "kind": "word",
+      "english": "menu",
+      "chinese": "菜单",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-menu"
+      ]
+    },
+    {
+      "id": "v3-w-coffee",
+      "kind": "word",
+      "english": "coffee",
+      "chinese": "咖啡",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-coffee"
+      ]
+    },
+    {
+      "id": "v3-w-tea",
+      "kind": "word",
+      "english": "tea",
+      "chinese": "茶",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-tea"
+      ]
+    },
+    {
+      "id": "v3-w-bill",
+      "kind": "word",
+      "english": "bill",
+      "chinese": "账单",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-bill"
+      ]
+    },
+    {
+      "id": "v3-w-card",
+      "kind": "word",
+      "english": "card",
+      "chinese": "银行卡；卡片",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-card"
+      ]
+    },
+    {
+      "id": "v3-w-name",
+      "kind": "word",
+      "english": "name",
+      "chinese": "名字",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-myname",
+        "v3-e-yourname"
+      ]
+    },
+    {
+      "id": "v3-w-time",
+      "kind": "word",
+      "english": "time",
+      "chinese": "时间",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-meeting"
+      ]
+    },
+    {
+      "id": "v3-w-meeting",
+      "kind": "word",
+      "english": "meeting",
+      "chinese": "会议",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-meeting"
+      ]
+    },
+    {
+      "id": "v3-w-email",
+      "kind": "word",
+      "english": "email",
+      "chinese": "电子邮件；发邮件",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-email"
+      ]
+    },
+    {
+      "id": "v3-w-work",
+      "kind": "word",
+      "english": "work",
+      "chinese": "工作",
+      "stage": 1,
+      "free": false,
+      "forms": [
+        "works",
+        "working",
+        "worked"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-play",
+      "kind": "word",
+      "english": "play",
+      "chinese": "玩；参加运动",
+      "stage": 1,
+      "free": false,
+      "forms": [
+        "plays",
+        "playing",
+        "played"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-w-soccer"
+      ],
+      "note": "真实常用搭配：play soccer（踢足球）、play games（玩游戏）。play football 的含义有地区差异，参见 football 词条。"
+    },
+    {
+      "id": "v3-w-football",
+      "kind": "word",
+      "english": "football",
+      "chinese": "英式常指足球；美式常指美式橄榄球",
+      "stage": 2,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "保留有价值词汇，但明确美式与英式词义差异，避免零基础学习者把美式 football 一律理解为足球。",
+      "links": [],
+      "supportOnly": true,
+      "note": "play football 是自然搭配，但含义有地区差异。美式表达“踢足球”优先用 play soccer。"
+    },
+    {
+      "id": "v3-w-game",
+      "kind": "word",
+      "english": "game",
+      "chinese": "游戏；比赛",
+      "stage": 1,
+      "free": false,
+      "forms": [
+        "games"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-want",
+      "kind": "word",
+      "english": "want",
+      "chinese": "想要",
+      "stage": 1,
+      "free": true,
+      "forms": [
+        "wants",
+        "wanted"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-water",
+        "v3-e-food",
+        "v3-e-checkin"
+      ]
+    },
+    {
+      "id": "v3-w-need",
+      "kind": "word",
+      "english": "need",
+      "chinese": "需要",
+      "stage": 1,
+      "free": true,
+      "forms": [
+        "needs",
+        "needed"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-help",
+        "v3-e-room"
+      ]
+    },
+    {
+      "id": "v3-w-like",
+      "kind": "word",
+      "english": "like",
+      "chinese": "喜欢",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-have",
+      "kind": "word",
+      "english": "have",
+      "chinese": "有；吃或喝（视语境）",
+      "stage": 1,
+      "free": false,
+      "forms": [
+        "has",
+        "had"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-pay",
+      "kind": "word",
+      "english": "pay",
+      "chinese": "付款",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-say",
+      "kind": "word",
+      "english": "say",
+      "chinese": "说",
+      "stage": 1,
+      "free": false,
+      "forms": [
+        "says",
+        "said"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-again"
+      ]
+    },
+    {
+      "id": "v3-w-speak",
+      "kind": "word",
+      "english": "speak",
+      "chinese": "说话",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-slowly"
+      ]
+    },
+    {
+      "id": "v3-w-understand",
+      "kind": "word",
+      "english": "understand",
+      "chinese": "理解",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-understand"
+      ]
+    },
+    {
+      "id": "v3-w-check",
+      "kind": "word",
+      "english": "check",
+      "chinese": "核实；检查",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-checkin",
+        "v3-e-check"
+      ]
+    },
+    {
+      "id": "v3-w-please",
+      "kind": "word",
+      "english": "please",
+      "chinese": "请",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-ticket",
+        "v3-e-airport",
+        "v3-e-menu",
+        "v3-e-coffee",
+        "v3-e-tea",
+        "v3-e-bill",
+        "v3-e-card",
+        "v3-e-yes",
+        "v3-e-again",
+        "v3-e-slowly",
+        "v3-e-yourname",
+        "v3-e-email"
+      ]
+    },
+    {
+      "id": "v3-w-thanks",
+      "kind": "word",
+      "english": "thanks",
+      "chinese": "谢谢",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-hello",
+      "kind": "word",
+      "english": "hello",
+      "chinese": "你好",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-hello"
+      ]
+    },
+    {
+      "id": "v3-w-yes",
+      "kind": "word",
+      "english": "yes",
+      "chinese": "是；好的",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-yes"
+      ]
+    },
+    {
+      "id": "v3-w-no",
+      "kind": "word",
+      "english": "no",
+      "chinese": "不；不是",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-no"
+      ]
+    },
+    {
+      "id": "v3-w-sorry",
+      "kind": "word",
+      "english": "sorry",
+      "chinese": "对不起",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-sorry"
+      ]
+    },
+    {
+      "id": "v3-w-excuse",
+      "kind": "word",
+      "english": "excuse",
+      "chinese": "原谅（常用于 excuse me）",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-excuse"
+      ]
+    },
+    {
+      "id": "v3-w-slowly",
+      "kind": "word",
+      "english": "slowly",
+      "chinese": "慢慢地",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-slowly"
+      ]
+    },
+    {
+      "id": "v3-w-again",
+      "kind": "word",
+      "english": "again",
+      "chinese": "再次",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-again"
+      ]
+    },
+    {
+      "id": "v3-w-here",
+      "kind": "word",
+      "english": "here",
+      "chinese": "这里",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-here",
+        "v3-e-key"
+      ]
+    },
+    {
+      "id": "v3-w-there",
+      "kind": "word",
+      "english": "there",
+      "chinese": "那里",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-where",
+      "kind": "word",
+      "english": "where",
+      "chinese": "哪里",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-hotel",
+        "v3-e-going"
+      ]
+    },
+    {
+      "id": "v3-w-what",
+      "kind": "word",
+      "english": "what",
+      "chinese": "什么",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-meeting"
+      ]
+    },
+    {
+      "id": "v3-w-how",
+      "kind": "word",
+      "english": "how",
+      "chinese": "怎样；多么",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-price"
+      ]
+    },
+    {
+      "id": "v3-w-much",
+      "kind": "word",
+      "english": "much",
+      "chinese": "多少（how much 常用于问价）",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-price"
+      ]
+    },
+    {
+      "id": "v3-w-some",
+      "kind": "word",
+      "english": "some",
+      "chinese": "一些",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-this",
+      "kind": "word",
+      "english": "this",
+      "chinese": "这个",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-that",
+      "kind": "word",
+      "english": "that",
+      "chinese": "那个",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-i",
+      "kind": "word",
+      "english": "I",
+      "chinese": "我",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-water",
+        "v3-e-food",
+        "v3-e-help",
+        "v3-e-unknown",
+        "v3-e-room",
+        "v3-e-checkin",
+        "v3-e-understand",
+        "v3-e-canhelp"
+      ]
+    },
+    {
+      "id": "v3-w-you",
+      "kind": "word",
+      "english": "you",
+      "chinese": "你；你们",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-no",
+        "v3-e-thanks",
+        "v3-e-here",
+        "v3-e-going",
+        "v3-e-canhelp",
+        "v3-e-nice"
+      ]
+    },
+    {
+      "id": "v3-w-we",
+      "kind": "word",
+      "english": "we",
+      "chinese": "我们",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-my",
+      "kind": "word",
+      "english": "my",
+      "chinese": "我的",
+      "stage": 1,
+      "free": true,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-myname"
+      ]
+    },
+    {
+      "id": "v3-w-your",
+      "kind": "word",
+      "english": "your",
+      "chinese": "你的；你们的",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-yourname",
+        "v3-e-key"
+      ]
+    },
+    {
+      "id": "v3-w-me",
+      "kind": "word",
+      "english": "me",
+      "chinese": "我（宾格）",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-follow",
+        "v3-e-excuse",
+        "v3-e-email"
+      ]
+    },
+    {
+      "id": "v3-w-is",
+      "kind": "word",
+      "english": "is",
+      "chinese": "是；处于（be 的一种形式）",
+      "stage": 1,
+      "free": false,
+      "forms": [
+        "be",
+        "am",
+        "was"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-hotel",
+        "v3-e-myname",
+        "v3-e-key",
+        "v3-e-meeting"
+      ]
+    },
+    {
+      "id": "v3-w-are",
+      "kind": "word",
+      "english": "are",
+      "chinese": "是；处于（be 的一种形式）",
+      "stage": 1,
+      "free": false,
+      "forms": [
+        "were"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-here",
+        "v3-e-going"
+      ]
+    },
+    {
+      "id": "v3-w-can",
+      "kind": "word",
+      "english": "can",
+      "chinese": "能；可以",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-canhelp"
+      ]
+    },
+    {
+      "id": "v3-w-at",
+      "kind": "word",
+      "english": "at",
+      "chinese": "在（时间或地点）",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-two"
+      ]
+    },
+    {
+      "id": "v3-w-two",
+      "kind": "word",
+      "english": "two",
+      "chinese": "二",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-two"
+      ]
+    },
+    {
+      "id": "v3-w-ten",
+      "kind": "word",
+      "english": "ten",
+      "chinese": "十",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-ten"
+      ]
+    },
+    {
+      "id": "v3-w-dollar",
+      "kind": "word",
+      "english": "dollar",
+      "chinese": "美元",
+      "stage": 1,
+      "free": false,
+      "forms": [
+        "dollars"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-ten"
+      ]
+    },
+    {
+      "id": "v3-w-key",
+      "kind": "word",
+      "english": "key",
+      "chinese": "钥匙",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-key"
+      ]
+    },
+    {
+      "id": "v3-w-nice",
+      "kind": "word",
+      "english": "nice",
+      "chinese": "令人愉快的；友好的",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-nice"
+      ]
+    },
+    {
+      "id": "v3-w-meet",
+      "kind": "word",
+      "english": "meet",
+      "chinese": "见面",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": [
+        "v3-e-nice"
+      ]
+    },
+    {
+      "id": "v3-w-now",
+      "kind": "word",
+      "english": "now",
+      "chinese": "现在",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-way",
+      "kind": "word",
+      "english": "way",
+      "chinese": "路；方式",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-w-repeat",
+      "kind": "word",
+      "english": "repeat",
+      "chinese": "重复",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "基础生活需求或基本表达所需；释义按本教材语境给出，不声称语料频率。",
+      "links": []
+    },
+    {
+      "id": "v3-e-water",
+      "kind": "expression",
+      "english": "I want water.",
+      "chinese": "我想要水。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-restaurant",
+      "variants": [
+        {
+          "level": 1,
+          "english": "I want water.",
+          "chinese": "我想要水。"
+        },
+        {
+          "level": 2,
+          "english": "I want some water.",
+          "chinese": "我想要一些水。"
+        },
+        {
+          "level": 3,
+          "english": "Could I have some water, please?",
+          "chinese": "请问可以给我一些水吗？"
+        }
+      ],
+      "aliases": [
+        "水",
+        "请给我水",
+        "我想喝水"
+      ],
+      "shortForms": [
+        "Water, please."
+      ],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-could",
+        "v3-w-water",
+        "v3-w-want",
+        "v3-w-i",
+        "v3-s-restaurant",
+        "v3-p-want"
+      ]
+    },
+    {
+      "id": "v3-e-food",
+      "kind": "expression",
+      "english": "I want food.",
+      "chinese": "我想吃东西。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-restaurant",
+      "variants": [
+        {
+          "level": 1,
+          "english": "I want food.",
+          "chinese": "我想吃东西。"
+        },
+        {
+          "level": 2,
+          "english": "I want something to eat.",
+          "chinese": "我想吃点东西。"
+        },
+        {
+          "level": 3,
+          "english": "Could I have something to eat, please?",
+          "chinese": "请问有吃的可以提供吗？"
+        }
+      ],
+      "aliases": [
+        "我想吃东西"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-to",
+        "v3-w-something",
+        "v3-w-eat",
+        "v3-w-could",
+        "v3-w-food",
+        "v3-w-want",
+        "v3-w-i",
+        "v3-s-restaurant",
+        "v3-p-want"
+      ]
+    },
+    {
+      "id": "v3-e-help",
+      "kind": "expression",
+      "english": "I need help.",
+      "chinese": "我需要帮助。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-help",
+      "variants": [
+        {
+          "level": 1,
+          "english": "I need help.",
+          "chinese": "我需要帮助。"
+        },
+        {
+          "level": 2,
+          "english": "Can you help me?",
+          "chinese": "你能帮我吗？"
+        },
+        {
+          "level": 3,
+          "english": "Could you help me, please?",
+          "chinese": "请问你能帮我吗？"
+        }
+      ],
+      "aliases": [
+        "帮帮我"
+      ],
+      "shortForms": [
+        "Help me."
+      ],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-could",
+        "v3-w-help",
+        "v3-w-need",
+        "v3-w-i",
+        "v3-s-help",
+        "v3-p-need"
+      ]
+    },
+    {
+      "id": "v3-e-go",
+      "kind": "expression",
+      "english": "Let's go.",
+      "chinese": "我们走吧。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-directions",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Let's go.",
+          "chinese": "我们走吧。"
+        },
+        {
+          "level": 2,
+          "english": "Let's go now.",
+          "chinese": "我们现在走吧。"
+        },
+        {
+          "level": 3,
+          "english": "Shall we go now?",
+          "chinese": "我们现在走好吗？"
+        }
+      ],
+      "aliases": [
+        "走吧"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-shall",
+        "v3-w-go",
+        "v3-s-directions"
+      ]
+    },
+    {
+      "id": "v3-e-follow",
+      "kind": "expression",
+      "english": "Follow me.",
+      "chinese": "跟我来。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-directions",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Follow me.",
+          "chinese": "跟我来。"
+        },
+        {
+          "level": 2,
+          "english": "Please follow me.",
+          "chinese": "请跟我来。"
+        },
+        {
+          "level": 3,
+          "english": "Please follow me this way.",
+          "chinese": "请跟我从这边走。"
+        }
+      ],
+      "aliases": [
+        "跟着我"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-follow",
+        "v3-w-me",
+        "v3-s-directions"
+      ]
+    },
+    {
+      "id": "v3-e-unknown",
+      "kind": "expression",
+      "english": "I don't know.",
+      "chinese": "我不知道。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-help",
+      "variants": [
+        {
+          "level": 1,
+          "english": "I don't know.",
+          "chinese": "我不知道。"
+        },
+        {
+          "level": 2,
+          "english": "Sorry, I don't know.",
+          "chinese": "对不起，我不知道。"
+        },
+        {
+          "level": 3,
+          "english": "I'm afraid I don't know.",
+          "chinese": "恐怕我不知道。"
+        }
+      ],
+      "aliases": [
+        "不知道"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-afraid",
+        "v3-w-know",
+        "v3-w-i",
+        "v3-s-help"
+      ]
+    },
+    {
+      "id": "v3-e-hotel",
+      "kind": "expression",
+      "english": "Where is the hotel?",
+      "chinese": "酒店在哪里？",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-directions",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Where is the hotel?",
+          "chinese": "酒店在哪里？"
+        },
+        {
+          "level": 2,
+          "english": "Where is this hotel?",
+          "chinese": "这家酒店在哪里？"
+        },
+        {
+          "level": 3,
+          "english": "Excuse me, where is the hotel?",
+          "chinese": "请问酒店在哪里？"
+        }
+      ],
+      "aliases": [
+        "酒店在哪"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-the",
+        "v3-w-hotel",
+        "v3-w-where",
+        "v3-w-is",
+        "v3-s-directions",
+        "v3-p-where"
+      ]
+    },
+    {
+      "id": "v3-e-price",
+      "kind": "expression",
+      "english": "How much?",
+      "chinese": "多少钱？",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-shopping",
+      "variants": [
+        {
+          "level": 1,
+          "english": "How much?",
+          "chinese": "多少钱？"
+        },
+        {
+          "level": 2,
+          "english": "How much is this?",
+          "chinese": "这个多少钱？"
+        },
+        {
+          "level": 3,
+          "english": "How much does this cost, please?",
+          "chinese": "请问这个要多少钱？"
+        }
+      ],
+      "aliases": [
+        "多少钱",
+        "这个多少钱"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-do",
+        "v3-w-cost",
+        "v3-w-how",
+        "v3-w-much",
+        "v3-s-shopping"
+      ]
+    },
+    {
+      "id": "v3-e-ticket",
+      "kind": "expression",
+      "english": "A ticket, please.",
+      "chinese": "请给我一张票。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-transport",
+      "variants": [
+        {
+          "level": 1,
+          "english": "A ticket, please.",
+          "chinese": "请给我一张票。"
+        },
+        {
+          "level": 2,
+          "english": "I need a ticket.",
+          "chinese": "我需要一张票。"
+        },
+        {
+          "level": 3,
+          "english": "Could I buy a ticket, please?",
+          "chinese": "请问我可以买一张票吗？"
+        }
+      ],
+      "aliases": [
+        "我要一张票"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-could",
+        "v3-w-buy",
+        "v3-w-a",
+        "v3-w-ticket",
+        "v3-w-please",
+        "v3-s-transport",
+        "v3-p-need",
+        "v3-p-please"
+      ]
+    },
+    {
+      "id": "v3-e-airport",
+      "kind": "expression",
+      "english": "The airport, please.",
+      "chinese": "请去机场。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-transport",
+      "variants": [
+        {
+          "level": 1,
+          "english": "The airport, please.",
+          "chinese": "请去机场。"
+        },
+        {
+          "level": 2,
+          "english": "Take me to the airport, please.",
+          "chinese": "请带我去机场。"
+        },
+        {
+          "level": 3,
+          "english": "Could you take me to the airport, please?",
+          "chinese": "请问可以带我去机场吗？"
+        }
+      ],
+      "aliases": [
+        "去机场"
+      ],
+      "shortForms": [],
+      "note": "第一层用于向司机或售票员说明目的地。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-to",
+        "v3-w-the",
+        "v3-w-take",
+        "v3-w-could",
+        "v3-w-airport",
+        "v3-w-please",
+        "v3-s-transport"
+      ]
+    },
+    {
+      "id": "v3-e-room",
+      "kind": "expression",
+      "english": "I need a room.",
+      "chinese": "我需要一个房间。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-hotel",
+      "variants": [
+        {
+          "level": 1,
+          "english": "I need a room.",
+          "chinese": "我需要一个房间。"
+        },
+        {
+          "level": 2,
+          "english": "I need a room for one night.",
+          "chinese": "我需要一个住一晚的房间。"
+        },
+        {
+          "level": 3,
+          "english": "Do you have a room for one night, please?",
+          "chinese": "请问有可以住一晚的房间吗？"
+        }
+      ],
+      "aliases": [
+        "我要房间"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-one",
+        "v3-w-night",
+        "v3-w-for",
+        "v3-w-do",
+        "v3-w-a",
+        "v3-w-room",
+        "v3-w-need",
+        "v3-w-i",
+        "v3-s-hotel",
+        "v3-p-need"
+      ]
+    },
+    {
+      "id": "v3-e-checkin",
+      "kind": "expression",
+      "english": "I want to check in.",
+      "chinese": "我想办理入住。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-hotel",
+      "variants": [
+        {
+          "level": 1,
+          "english": "I want to check in.",
+          "chinese": "我想办理入住。"
+        },
+        {
+          "level": 2,
+          "english": "I want to check in now.",
+          "chinese": "我现在想办理入住。"
+        },
+        {
+          "level": 3,
+          "english": "I'd like to check in, please.",
+          "chinese": "我想办理入住，谢谢。"
+        }
+      ],
+      "aliases": [
+        "办理入住"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-to",
+        "v3-w-in",
+        "v3-w-want",
+        "v3-w-check",
+        "v3-w-i",
+        "v3-s-hotel"
+      ]
+    },
+    {
+      "id": "v3-e-menu",
+      "kind": "expression",
+      "english": "The menu, please.",
+      "chinese": "请给我菜单。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-restaurant",
+      "variants": [
+        {
+          "level": 1,
+          "english": "The menu, please.",
+          "chinese": "请给我菜单。"
+        },
+        {
+          "level": 2,
+          "english": "Can I see the menu?",
+          "chinese": "我可以看一下菜单吗？"
+        },
+        {
+          "level": 3,
+          "english": "Could I see the menu, please?",
+          "chinese": "请问可以给我看一下菜单吗？"
+        }
+      ],
+      "aliases": [
+        "菜单"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-the",
+        "v3-w-see",
+        "v3-w-could",
+        "v3-w-menu",
+        "v3-w-please",
+        "v3-s-restaurant",
+        "v3-p-please",
+        "v3-p-can"
+      ]
+    },
+    {
+      "id": "v3-e-coffee",
+      "kind": "expression",
+      "english": "Coffee, please.",
+      "chinese": "请给我一杯咖啡。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-restaurant",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Coffee, please.",
+          "chinese": "请给我一杯咖啡。"
+        },
+        {
+          "level": 2,
+          "english": "I want a coffee.",
+          "chinese": "我想要一杯咖啡。"
+        },
+        {
+          "level": 3,
+          "english": "Could I have a coffee, please?",
+          "chinese": "请问可以给我一杯咖啡吗？"
+        }
+      ],
+      "aliases": [
+        "咖啡"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-could",
+        "v3-w-a",
+        "v3-w-coffee",
+        "v3-w-please",
+        "v3-s-restaurant",
+        "v3-p-want",
+        "v3-p-please"
+      ]
+    },
+    {
+      "id": "v3-e-tea",
+      "kind": "expression",
+      "english": "Tea, please.",
+      "chinese": "请给我一杯茶。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-restaurant",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Tea, please.",
+          "chinese": "请给我一杯茶。"
+        },
+        {
+          "level": 2,
+          "english": "I want some tea.",
+          "chinese": "我想喝点茶。"
+        },
+        {
+          "level": 3,
+          "english": "Could I have a cup of tea, please?",
+          "chinese": "请问可以给我一杯茶吗？"
+        }
+      ],
+      "aliases": [
+        "茶"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-of",
+        "v3-w-cup",
+        "v3-w-could",
+        "v3-w-a",
+        "v3-w-tea",
+        "v3-w-please",
+        "v3-s-restaurant",
+        "v3-p-want",
+        "v3-p-please"
+      ]
+    },
+    {
+      "id": "v3-e-bill",
+      "kind": "expression",
+      "english": "The bill, please.",
+      "chinese": "请给我账单。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-restaurant",
+      "variants": [
+        {
+          "level": 1,
+          "english": "The bill, please.",
+          "chinese": "请给我账单。"
+        },
+        {
+          "level": 2,
+          "english": "Can we have the bill?",
+          "chinese": "我们可以结账吗？"
+        },
+        {
+          "level": 3,
+          "english": "Could we have the bill, please?",
+          "chinese": "请问我们可以结账吗？"
+        }
+      ],
+      "aliases": [
+        "结账"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-the",
+        "v3-w-could",
+        "v3-w-bill",
+        "v3-w-please",
+        "v3-s-restaurant",
+        "v3-p-please"
+      ]
+    },
+    {
+      "id": "v3-e-card",
+      "kind": "expression",
+      "english": "By card, please.",
+      "chinese": "我刷卡，谢谢。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-shopping",
+      "variants": [
+        {
+          "level": 1,
+          "english": "By card, please.",
+          "chinese": "我刷卡，谢谢。"
+        },
+        {
+          "level": 2,
+          "english": "Can I pay by card?",
+          "chinese": "我可以用银行卡付款吗？"
+        },
+        {
+          "level": 3,
+          "english": "May I pay by card, please?",
+          "chinese": "请问可以用银行卡付款吗？"
+        }
+      ],
+      "aliases": [
+        "刷卡"
+      ],
+      "shortForms": [],
+      "note": "第一层用于回答付款方式，不能脱离付款语境把它当成完整问句。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-may",
+        "v3-w-by",
+        "v3-w-card",
+        "v3-w-please",
+        "v3-s-shopping",
+        "v3-p-can"
+      ]
+    },
+    {
+      "id": "v3-e-yes",
+      "kind": "expression",
+      "english": "Yes, please.",
+      "chinese": "好的，谢谢。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-greetings",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Yes, please.",
+          "chinese": "好的，谢谢。"
+        },
+        {
+          "level": 2,
+          "english": "Yes, I'd like some.",
+          "chinese": "是的，我想要一些。"
+        },
+        {
+          "level": 3,
+          "english": "Yes, please. Thank you.",
+          "chinese": "是的，麻烦你了，谢谢。"
+        }
+      ],
+      "aliases": [
+        "好的"
+      ],
+      "shortForms": [],
+      "note": "自然的简短应答，先结合场景理解再使用。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-thank",
+        "v3-w-please",
+        "v3-w-yes",
+        "v3-s-greetings"
+      ]
+    },
+    {
+      "id": "v3-e-no",
+      "kind": "expression",
+      "english": "No, thank you.",
+      "chinese": "不用，谢谢。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-greetings",
+      "variants": [
+        {
+          "level": 1,
+          "english": "No, thank you.",
+          "chinese": "不用，谢谢。"
+        },
+        {
+          "level": 2,
+          "english": "No, I don't need it.",
+          "chinese": "不用了，我不需要。"
+        },
+        {
+          "level": 3,
+          "english": "Thank you, but I don't need it right now.",
+          "chinese": "谢谢，但我目前不需要。"
+        }
+      ],
+      "aliases": [
+        "不用了"
+      ],
+      "shortForms": [],
+      "note": "自然的简短应答，先结合场景理解再使用。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-thank",
+        "v3-w-right",
+        "v3-w-it",
+        "v3-w-but",
+        "v3-w-no",
+        "v3-w-you",
+        "v3-s-greetings"
+      ]
+    },
+    {
+      "id": "v3-e-excuse",
+      "kind": "expression",
+      "english": "Excuse me.",
+      "chinese": "打扰一下。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-help",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Excuse me.",
+          "chinese": "打扰一下。"
+        },
+        {
+          "level": 2,
+          "english": "Excuse me. I need help.",
+          "chinese": "打扰一下，我需要帮助。"
+        },
+        {
+          "level": 3,
+          "english": "Excuse me, could you help me?",
+          "chinese": "打扰一下，你能帮我吗？"
+        }
+      ],
+      "aliases": [
+        "打扰一下"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-could",
+        "v3-w-excuse",
+        "v3-w-me",
+        "v3-s-help"
+      ]
+    },
+    {
+      "id": "v3-e-sorry",
+      "kind": "expression",
+      "english": "Sorry.",
+      "chinese": "对不起。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-greetings",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Sorry.",
+          "chinese": "对不起。"
+        },
+        {
+          "level": 2,
+          "english": "I'm sorry.",
+          "chinese": "我很抱歉。"
+        },
+        {
+          "level": 3,
+          "english": "I'm sorry about that.",
+          "chinese": "对此我很抱歉。"
+        }
+      ],
+      "aliases": [
+        "对不起"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-about",
+        "v3-w-sorry",
+        "v3-s-greetings"
+      ]
+    },
+    {
+      "id": "v3-e-thanks",
+      "kind": "expression",
+      "english": "Thank you.",
+      "chinese": "谢谢。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-greetings",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Thank you.",
+          "chinese": "谢谢。"
+        },
+        {
+          "level": 2,
+          "english": "Thank you very much.",
+          "chinese": "非常感谢。"
+        },
+        {
+          "level": 3,
+          "english": "Thank you very much for your help.",
+          "chinese": "非常感谢你的帮助。"
+        }
+      ],
+      "aliases": [
+        "谢谢"
+      ],
+      "shortForms": [
+        "Thanks."
+      ],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-very",
+        "v3-w-thank",
+        "v3-w-for",
+        "v3-w-you",
+        "v3-s-greetings"
+      ]
+    },
+    {
+      "id": "v3-e-welcome",
+      "kind": "expression",
+      "english": "You're welcome.",
+      "chinese": "不客气。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-greetings",
+      "variants": [
+        {
+          "level": 1,
+          "english": "You're welcome.",
+          "chinese": "不客气。"
+        },
+        {
+          "level": 2,
+          "english": "You're welcome. Happy to help.",
+          "chinese": "不客气，很高兴能帮忙。"
+        },
+        {
+          "level": 3,
+          "english": "You're welcome. I'm glad I could help.",
+          "chinese": "不客气，很高兴能帮上忙。"
+        }
+      ],
+      "aliases": [
+        "不客气"
+      ],
+      "shortForms": [],
+      "note": "自然的简短应答，先结合场景理解再使用。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-welcome",
+        "v3-w-to",
+        "v3-w-happy",
+        "v3-w-glad",
+        "v3-w-could",
+        "v3-s-greetings"
+      ]
+    },
+    {
+      "id": "v3-e-understand",
+      "kind": "expression",
+      "english": "I don't understand.",
+      "chinese": "我不明白。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-help",
+      "variants": [
+        {
+          "level": 1,
+          "english": "I don't understand.",
+          "chinese": "我不明白。"
+        },
+        {
+          "level": 2,
+          "english": "Sorry, I don't understand.",
+          "chinese": "对不起，我不明白。"
+        },
+        {
+          "level": 3,
+          "english": "I'm sorry, I didn't understand that.",
+          "chinese": "不好意思，我没听明白。"
+        }
+      ],
+      "aliases": [
+        "没听懂",
+        "我不懂"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-understand",
+        "v3-w-i",
+        "v3-s-help"
+      ]
+    },
+    {
+      "id": "v3-e-again",
+      "kind": "expression",
+      "english": "Say it again, please.",
+      "chinese": "请再说一遍。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-help",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Say it again, please.",
+          "chinese": "请再说一遍。"
+        },
+        {
+          "level": 2,
+          "english": "Can you say it again?",
+          "chinese": "你能再说一遍吗？"
+        },
+        {
+          "level": 3,
+          "english": "Could you say that again, please?",
+          "chinese": "请问你能再说一遍吗？"
+        }
+      ],
+      "aliases": [
+        "再说一遍"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-it",
+        "v3-w-could",
+        "v3-w-say",
+        "v3-w-please",
+        "v3-w-again",
+        "v3-s-help"
+      ]
+    },
+    {
+      "id": "v3-e-slowly",
+      "kind": "expression",
+      "english": "Speak slowly, please.",
+      "chinese": "请说慢一点。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-help",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Speak slowly, please.",
+          "chinese": "请说慢一点。"
+        },
+        {
+          "level": 2,
+          "english": "Please speak more slowly.",
+          "chinese": "请说得慢一些。"
+        },
+        {
+          "level": 3,
+          "english": "Could you speak more slowly, please?",
+          "chinese": "请问你能说慢一点吗？"
+        }
+      ],
+      "aliases": [
+        "说慢一点"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-more",
+        "v3-w-could",
+        "v3-w-speak",
+        "v3-w-please",
+        "v3-w-slowly",
+        "v3-s-help"
+      ]
+    },
+    {
+      "id": "v3-e-myname",
+      "kind": "expression",
+      "english": "My name is Li.",
+      "chinese": "我叫李。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-greetings",
+      "variants": [
+        {
+          "level": 1,
+          "english": "My name is Li.",
+          "chinese": "我叫李。"
+        },
+        {
+          "level": 2,
+          "english": "Hello, my name is Li.",
+          "chinese": "你好，我叫李。"
+        },
+        {
+          "level": 3,
+          "english": "Hello, my name is Li. It's nice to meet you.",
+          "chinese": "你好，我叫李，很高兴认识你。"
+        }
+      ],
+      "aliases": [
+        "我叫李"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-to",
+        "v3-w-name",
+        "v3-w-my",
+        "v3-w-is",
+        "v3-s-greetings",
+        "v3-p-name"
+      ]
+    },
+    {
+      "id": "v3-e-yourname",
+      "kind": "expression",
+      "english": "Your name, please?",
+      "chinese": "请问你的名字？",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-hotel",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Your name, please?",
+          "chinese": "请问你的名字？"
+        },
+        {
+          "level": 2,
+          "english": "What's your name?",
+          "chinese": "你叫什么名字？"
+        },
+        {
+          "level": 3,
+          "english": "May I have your name, please?",
+          "chinese": "请问你叫什么名字？"
+        }
+      ],
+      "aliases": [
+        "你的名字"
+      ],
+      "shortForms": [],
+      "note": "自然的简短应答，先结合场景理解再使用。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-may",
+        "v3-w-name",
+        "v3-w-please",
+        "v3-w-your",
+        "v3-s-hotel"
+      ]
+    },
+    {
+      "id": "v3-e-here",
+      "kind": "expression",
+      "english": "Here you are.",
+      "chinese": "给你。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-shopping",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Here you are.",
+          "chinese": "给你。"
+        },
+        {
+          "level": 2,
+          "english": "Here is what you asked for.",
+          "chinese": "这就是你要的东西。"
+        },
+        {
+          "level": 3,
+          "english": "Here you are. I hope this is what you need.",
+          "chinese": "给你，希望这正是你需要的。"
+        }
+      ],
+      "aliases": [
+        "给你"
+      ],
+      "shortForms": [],
+      "note": "自然的简短应答，先结合场景理解再使用。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-hope",
+        "v3-w-for",
+        "v3-w-ask",
+        "v3-w-here",
+        "v3-w-you",
+        "v3-w-are",
+        "v3-s-shopping"
+      ]
+    },
+    {
+      "id": "v3-e-key",
+      "kind": "expression",
+      "english": "Here is your key.",
+      "chinese": "这是你的钥匙。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-hotel",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Here is your key.",
+          "chinese": "这是你的钥匙。"
+        },
+        {
+          "level": 2,
+          "english": "Here is your room key.",
+          "chinese": "这是你房间的钥匙。"
+        },
+        {
+          "level": 3,
+          "english": "Here is your room key. Please let me know if you need help.",
+          "chinese": "这是你的房间钥匙，有需要请告诉我。"
+        }
+      ],
+      "aliases": [
+        "你的钥匙"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-let",
+        "v3-w-if",
+        "v3-w-here",
+        "v3-w-your",
+        "v3-w-is",
+        "v3-w-key",
+        "v3-s-hotel"
+      ]
+    },
+    {
+      "id": "v3-e-ten",
+      "kind": "expression",
+      "english": "Ten dollars.",
+      "chinese": "十美元。",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-shopping",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Ten dollars.",
+          "chinese": "十美元。"
+        },
+        {
+          "level": 2,
+          "english": "It's ten dollars.",
+          "chinese": "这个十美元。"
+        },
+        {
+          "level": 3,
+          "english": "The price is ten dollars.",
+          "chinese": "这个的价格是十美元。"
+        }
+      ],
+      "aliases": [
+        "十美元"
+      ],
+      "shortForms": [],
+      "note": "自然的简短应答，先结合场景理解再使用。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-the",
+        "v3-w-price",
+        "v3-w-ten",
+        "v3-w-dollar",
+        "v3-s-shopping"
+      ]
+    },
+    {
+      "id": "v3-e-going",
+      "kind": "expression",
+      "english": "Where are you going?",
+      "chinese": "你要去哪里？",
+      "stage": 1,
+      "free": false,
+      "scene": "v3-s-transport",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Where are you going?",
+          "chinese": "你要去哪里？"
+        },
+        {
+          "level": 2,
+          "english": "Where are you going now?",
+          "chinese": "你现在要去哪里？"
+        },
+        {
+          "level": 3,
+          "english": "May I ask where you are going?",
+          "chinese": "请问你要去哪里？"
+        }
+      ],
+      "aliases": [
+        "你去哪里"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-may",
+        "v3-w-ask",
+        "v3-w-go",
+        "v3-w-where",
+        "v3-w-you",
+        "v3-w-are",
+        "v3-s-transport"
+      ]
+    },
+    {
+      "id": "v3-e-ofcourse",
+      "kind": "expression",
+      "english": "Of course.",
+      "chinese": "当然可以。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-help",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Of course.",
+          "chinese": "当然可以。"
+        },
+        {
+          "level": 2,
+          "english": "Of course. I can help.",
+          "chinese": "当然，我可以帮忙。"
+        },
+        {
+          "level": 3,
+          "english": "Of course. I'd be happy to help.",
+          "chinese": "当然，我很乐意帮忙。"
+        }
+      ],
+      "aliases": [
+        "当然可以"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-to",
+        "v3-w-of",
+        "v3-w-happy",
+        "v3-w-course",
+        "v3-s-help"
+      ]
+    },
+    {
+      "id": "v3-e-canhelp",
+      "kind": "expression",
+      "english": "Can I help you?",
+      "chinese": "我能帮你吗？",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-help",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Can I help you?",
+          "chinese": "我能帮你吗？"
+        },
+        {
+          "level": 2,
+          "english": "Do you need some help?",
+          "chinese": "你需要帮助吗？"
+        },
+        {
+          "level": 3,
+          "english": "Is there anything I can help you with?",
+          "chinese": "有什么我可以帮你的吗？"
+        }
+      ],
+      "aliases": [
+        "需要帮助吗"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-with",
+        "v3-w-do",
+        "v3-w-anything",
+        "v3-w-help",
+        "v3-w-i",
+        "v3-w-you",
+        "v3-w-can",
+        "v3-s-help"
+      ]
+    },
+    {
+      "id": "v3-e-hello",
+      "kind": "expression",
+      "english": "Hello.",
+      "chinese": "你好。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-greetings",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Hello.",
+          "chinese": "你好。"
+        },
+        {
+          "level": 2,
+          "english": "Hello. How are you?",
+          "chinese": "你好，你好吗？"
+        },
+        {
+          "level": 3,
+          "english": "Hello. It's nice to meet you.",
+          "chinese": "你好，很高兴认识你。"
+        }
+      ],
+      "aliases": [
+        "你好"
+      ],
+      "shortForms": [
+        "Hi."
+      ],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-to",
+        "v3-w-hi",
+        "v3-w-hello",
+        "v3-s-greetings"
+      ]
+    },
+    {
+      "id": "v3-e-nice",
+      "kind": "expression",
+      "english": "Nice to meet you.",
+      "chinese": "很高兴认识你。",
+      "stage": 1,
+      "free": true,
+      "scene": "v3-s-greetings",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Nice to meet you.",
+          "chinese": "很高兴认识你。"
+        },
+        {
+          "level": 2,
+          "english": "It's nice to meet you.",
+          "chinese": "我很高兴认识你。"
+        },
+        {
+          "level": 3,
+          "english": "It's nice to meet you. I hope to see you again.",
+          "chinese": "认识你很高兴，期待再见。"
+        }
+      ],
+      "aliases": [
+        "很高兴认识你"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-to",
+        "v3-w-see",
+        "v3-w-hope",
+        "v3-w-you",
+        "v3-w-nice",
+        "v3-w-meet",
+        "v3-s-greetings"
+      ]
+    },
+    {
+      "id": "v3-e-meeting",
+      "kind": "expression",
+      "english": "What time is the meeting?",
+      "chinese": "会议几点开始？",
+      "stage": 2,
+      "free": false,
+      "scene": "v3-s-work",
+      "variants": [
+        {
+          "level": 1,
+          "english": "What time is the meeting?",
+          "chinese": "会议几点开始？"
+        },
+        {
+          "level": 2,
+          "english": "What time is the meeting today?",
+          "chinese": "今天的会议几点开始？"
+        },
+        {
+          "level": 3,
+          "english": "Could you tell me what time the meeting is today?",
+          "chinese": "请问今天的会议几点开始？"
+        }
+      ],
+      "aliases": [
+        "会议几点"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-today",
+        "v3-w-the",
+        "v3-w-tell",
+        "v3-w-could",
+        "v3-w-time",
+        "v3-w-meeting",
+        "v3-w-what",
+        "v3-w-is",
+        "v3-s-work",
+        "v3-p-question"
+      ]
+    },
+    {
+      "id": "v3-e-two",
+      "kind": "expression",
+      "english": "At two.",
+      "chinese": "两点。",
+      "stage": 2,
+      "free": false,
+      "scene": "v3-s-work",
+      "variants": [
+        {
+          "level": 1,
+          "english": "At two.",
+          "chinese": "两点。"
+        },
+        {
+          "level": 2,
+          "english": "The meeting is at two.",
+          "chinese": "会议两点开始。"
+        },
+        {
+          "level": 3,
+          "english": "Today's meeting is at two.",
+          "chinese": "今天的会议两点开始。"
+        }
+      ],
+      "aliases": [
+        "两点"
+      ],
+      "shortForms": [],
+      "note": "自然的简短应答，先结合场景理解再使用。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-the",
+        "v3-w-at",
+        "v3-w-two",
+        "v3-s-work"
+      ]
+    },
+    {
+      "id": "v3-e-email",
+      "kind": "expression",
+      "english": "Please email me.",
+      "chinese": "请给我发邮件。",
+      "stage": 2,
+      "free": false,
+      "scene": "v3-s-work",
+      "variants": [
+        {
+          "level": 1,
+          "english": "Please email me.",
+          "chinese": "请给我发邮件。"
+        },
+        {
+          "level": 2,
+          "english": "Please email me the time.",
+          "chinese": "请把时间通过邮件发给我。"
+        },
+        {
+          "level": 3,
+          "english": "Could you email me the time, please?",
+          "chinese": "请问你可以把时间通过邮件发给我吗？"
+        }
+      ],
+      "aliases": [
+        "给我发邮件"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-the",
+        "v3-w-could",
+        "v3-w-email",
+        "v3-w-please",
+        "v3-w-me",
+        "v3-s-work"
+      ]
+    },
+    {
+      "id": "v3-e-check",
+      "kind": "expression",
+      "english": "I'll check.",
+      "chinese": "我会核实一下。",
+      "stage": 2,
+      "free": false,
+      "scene": "v3-s-work",
+      "variants": [
+        {
+          "level": 1,
+          "english": "I'll check.",
+          "chinese": "我会核实一下。"
+        },
+        {
+          "level": 2,
+          "english": "I'll check for you.",
+          "chinese": "我会为你核实一下。"
+        },
+        {
+          "level": 3,
+          "english": "I'll check for you and get back to you.",
+          "chinese": "我会为你核实，随后回复你。"
+        }
+      ],
+      "aliases": [
+        "核实一下"
+      ],
+      "shortForms": [],
+      "note": "优先掌握第一层，第二、三层可稍后再学。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "用已逐条自查的自然短表达作为起点；更完整和礼貌的表达保留在后两层。",
+      "links": [
+        "v3-w-to",
+        "v3-w-get",
+        "v3-w-for",
+        "v3-w-back",
+        "v3-w-and",
+        "v3-w-check",
+        "v3-s-work",
+        "v3-p-check"
+      ]
+    },
+    {
+      "id": "v3-p-want",
+      "kind": "pattern",
+      "english": "I want …",
+      "chinese": "我想要……",
+      "stage": 1,
+      "free": true,
+      "examples": [
+        "v3-e-water",
+        "v3-e-food",
+        "v3-e-coffee",
+        "v3-e-tea"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "仅使用已编写并审核的完整例句，不用任意字符串替换生成教材。",
+      "links": [
+        "v3-e-water",
+        "v3-e-food",
+        "v3-e-coffee",
+        "v3-e-tea"
+      ]
+    },
+    {
+      "id": "v3-p-need",
+      "kind": "pattern",
+      "english": "I need …",
+      "chinese": "我需要……",
+      "stage": 1,
+      "free": true,
+      "examples": [
+        "v3-e-help",
+        "v3-e-room",
+        "v3-e-ticket"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "仅使用已编写并审核的完整例句，不用任意字符串替换生成教材。",
+      "links": [
+        "v3-e-help",
+        "v3-e-room",
+        "v3-e-ticket"
+      ]
+    },
+    {
+      "id": "v3-p-where",
+      "kind": "pattern",
+      "english": "Where is …?",
+      "chinese": "……在哪里？",
+      "stage": 1,
+      "free": false,
+      "examples": [
+        "v3-e-hotel"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "仅使用已编写并审核的完整例句，不用任意字符串替换生成教材。",
+      "links": [
+        "v3-e-hotel"
+      ]
+    },
+    {
+      "id": "v3-p-please",
+      "kind": "pattern",
+      "english": "…, please.",
+      "chinese": "……，请。",
+      "stage": 1,
+      "free": false,
+      "examples": [
+        "v3-e-ticket",
+        "v3-e-coffee",
+        "v3-e-tea",
+        "v3-e-menu",
+        "v3-e-bill"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "仅使用已编写并审核的完整例句，不用任意字符串替换生成教材。",
+      "links": [
+        "v3-e-ticket",
+        "v3-e-coffee",
+        "v3-e-tea",
+        "v3-e-menu",
+        "v3-e-bill"
+      ]
+    },
+    {
+      "id": "v3-p-name",
+      "kind": "pattern",
+      "english": "My name is …",
+      "chinese": "我叫……",
+      "stage": 1,
+      "free": true,
+      "examples": [
+        "v3-e-myname"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "仅使用已编写并审核的完整例句，不用任意字符串替换生成教材。",
+      "links": [
+        "v3-e-myname"
+      ]
+    },
+    {
+      "id": "v3-p-can",
+      "kind": "pattern",
+      "english": "Can I …?",
+      "chinese": "我可以……吗？",
+      "stage": 2,
+      "free": false,
+      "examples": [
+        "v3-e-card",
+        "v3-e-menu"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "仅使用已编写并审核的完整例句，不用任意字符串替换生成教材。",
+      "links": [
+        "v3-e-card",
+        "v3-e-menu"
+      ]
+    },
+    {
+      "id": "v3-p-question",
+      "kind": "pattern",
+      "english": "What time is …?",
+      "chinese": "……在几点？",
+      "stage": 2,
+      "free": false,
+      "examples": [
+        "v3-e-meeting"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "仅使用已编写并审核的完整例句，不用任意字符串替换生成教材。",
+      "links": [
+        "v3-e-meeting"
+      ]
+    },
+    {
+      "id": "v3-p-check",
+      "kind": "pattern",
+      "english": "I'll …",
+      "chinese": "我会……",
+      "stage": 2,
+      "free": false,
+      "examples": [
+        "v3-e-check"
+      ],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "仅使用已编写并审核的完整例句，不用任意字符串替换生成教材。",
+      "links": [
+        "v3-e-check"
+      ]
+    },
+    {
+      "id": "v3-s-restaurant",
+      "kind": "scene",
+      "english": "restaurant",
+      "chinese": "餐厅点单",
+      "stage": 1,
+      "free": true,
+      "turns": [
+        {
+          "role": "a",
+          "itemId": "v3-e-water"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-here"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-thanks"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-welcome"
+        }
+      ],
+      "roles": {
+        "a": "客人",
+        "b": "服务员"
+      },
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "围绕一个真实交流目标，使用可理解且前后连贯的双人对话；台词复用同一表达ID。",
+      "links": [
+        "v3-e-water",
+        "v3-e-here",
+        "v3-e-thanks",
+        "v3-e-welcome"
+      ]
+    },
+    {
+      "id": "v3-s-hotel",
+      "kind": "scene",
+      "english": "hotel",
+      "chinese": "酒店入住",
+      "stage": 1,
+      "free": false,
+      "turns": [
+        {
+          "role": "a",
+          "itemId": "v3-e-checkin"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-yourname"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-myname"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-key"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-thanks"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-welcome"
+        }
+      ],
+      "roles": {
+        "a": "旅客",
+        "b": "酒店前台"
+      },
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "围绕一个真实交流目标，使用可理解且前后连贯的双人对话；台词复用同一表达ID。",
+      "links": [
+        "v3-e-checkin",
+        "v3-e-yourname",
+        "v3-e-myname",
+        "v3-e-key",
+        "v3-e-thanks",
+        "v3-e-welcome"
+      ]
+    },
+    {
+      "id": "v3-s-shopping",
+      "kind": "scene",
+      "english": "shopping",
+      "chinese": "购物付款",
+      "stage": 1,
+      "free": false,
+      "turns": [
+        {
+          "role": "a",
+          "itemId": "v3-e-price"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-ten"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-card"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-ofcourse"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-thanks"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-welcome"
+        }
+      ],
+      "roles": {
+        "a": "顾客",
+        "b": "店员"
+      },
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "围绕一个真实交流目标，使用可理解且前后连贯的双人对话；台词复用同一表达ID。",
+      "links": [
+        "v3-e-price",
+        "v3-e-ten",
+        "v3-e-card",
+        "v3-e-ofcourse",
+        "v3-e-thanks",
+        "v3-e-welcome"
+      ]
+    },
+    {
+      "id": "v3-s-transport",
+      "kind": "scene",
+      "english": "transport",
+      "chinese": "买票与交通",
+      "stage": 1,
+      "free": false,
+      "turns": [
+        {
+          "role": "a",
+          "itemId": "v3-e-ticket"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-going"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-airport"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-here"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-thanks"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-welcome"
+        }
+      ],
+      "roles": {
+        "a": "乘客",
+        "b": "售票员"
+      },
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "围绕一个真实交流目标，使用可理解且前后连贯的双人对话；台词复用同一表达ID。",
+      "links": [
+        "v3-e-ticket",
+        "v3-e-going",
+        "v3-e-airport",
+        "v3-e-here",
+        "v3-e-thanks",
+        "v3-e-welcome"
+      ]
+    },
+    {
+      "id": "v3-s-help",
+      "kind": "scene",
+      "english": "help",
+      "chinese": "求助与理解",
+      "stage": 1,
+      "free": true,
+      "turns": [
+        {
+          "role": "a",
+          "itemId": "v3-e-excuse"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-canhelp"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-help"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-ofcourse"
+        }
+      ],
+      "roles": {
+        "a": "求助的人",
+        "b": "帮忙的人"
+      },
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "围绕一个真实交流目标，使用可理解且前后连贯的双人对话；台词复用同一表达ID。",
+      "links": [
+        "v3-e-excuse",
+        "v3-e-canhelp",
+        "v3-e-help",
+        "v3-e-ofcourse"
+      ]
+    },
+    {
+      "id": "v3-s-directions",
+      "kind": "scene",
+      "english": "directions",
+      "chinese": "问路与带路",
+      "stage": 1,
+      "free": false,
+      "turns": [
+        {
+          "role": "a",
+          "itemId": "v3-e-excuse"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-canhelp"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-hotel"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-follow"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-thanks"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-welcome"
+        }
+      ],
+      "roles": {
+        "a": "问路的人",
+        "b": "指路的人"
+      },
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "围绕一个真实交流目标，使用可理解且前后连贯的双人对话；台词复用同一表达ID。",
+      "links": [
+        "v3-e-excuse",
+        "v3-e-canhelp",
+        "v3-e-hotel",
+        "v3-e-follow",
+        "v3-e-thanks",
+        "v3-e-welcome"
+      ]
+    },
+    {
+      "id": "v3-s-work",
+      "kind": "scene",
+      "english": "work",
+      "chinese": "简单工作交流",
+      "stage": 2,
+      "free": false,
+      "turns": [
+        {
+          "role": "a",
+          "itemId": "v3-e-meeting"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-two"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-email"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-ofcourse"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-thanks"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-welcome"
+        }
+      ],
+      "roles": {
+        "a": "同事A",
+        "b": "同事B"
+      },
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "围绕一个真实交流目标，使用可理解且前后连贯的双人对话；台词复用同一表达ID。",
+      "links": [
+        "v3-e-meeting",
+        "v3-e-two",
+        "v3-e-email",
+        "v3-e-ofcourse",
+        "v3-e-thanks",
+        "v3-e-welcome"
+      ]
+    },
+    {
+      "id": "v3-s-greetings",
+      "kind": "scene",
+      "english": "greetings",
+      "chinese": "见面与介绍",
+      "stage": 1,
+      "free": true,
+      "turns": [
+        {
+          "role": "a",
+          "itemId": "v3-e-hello"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-hello"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-myname"
+        },
+        {
+          "role": "b",
+          "itemId": "v3-e-nice"
+        },
+        {
+          "role": "a",
+          "itemId": "v3-e-nice"
+        }
+      ],
+      "roles": {
+        "a": "介绍自己的人",
+        "b": "新认识的朋友"
+      },
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "retain",
+      "reason": "围绕一个真实交流目标，使用可理解且前后连贯的双人对话；台词复用同一表达ID。",
+      "links": [
+        "v3-e-hello",
+        "v3-e-myname",
+        "v3-e-nice"
+      ]
+    },
+    {
+      "id": "v3-w-a",
+      "kind": "word",
+      "english": "a",
+      "chinese": "一个；一位（不定冠词）",
+      "stage": 2,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-ticket",
+        "v3-e-room",
+        "v3-e-coffee",
+        "v3-e-tea"
+      ]
+    },
+    {
+      "id": "v3-w-about",
+      "kind": "word",
+      "english": "about",
+      "chinese": "关于；对于",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-sorry"
+      ]
+    },
+    {
+      "id": "v3-w-afraid",
+      "kind": "word",
+      "english": "afraid",
+      "chinese": "担心的；在 I am afraid 中可表示“恐怕”",
+      "stage": 3,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-unknown"
+      ]
+    },
+    {
+      "id": "v3-w-and",
+      "kind": "word",
+      "english": "and",
+      "chinese": "和；并且",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-check"
+      ]
+    },
+    {
+      "id": "v3-w-anything",
+      "kind": "word",
+      "english": "anything",
+      "chinese": "任何东西；任何事情",
+      "stage": 3,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-canhelp"
+      ]
+    },
+    {
+      "id": "v3-w-ask",
+      "kind": "word",
+      "english": "ask",
+      "chinese": "问；询问",
+      "stage": 2,
+      "free": true,
+      "forms": [
+        "asked"
+      ],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-here",
+        "v3-e-going"
+      ]
+    },
+    {
+      "id": "v3-w-back",
+      "kind": "word",
+      "english": "back",
+      "chinese": "回来；回去",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-check"
+      ]
+    },
+    {
+      "id": "v3-w-but",
+      "kind": "word",
+      "english": "but",
+      "chinese": "但是",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-no"
+      ]
+    },
+    {
+      "id": "v3-w-buy",
+      "kind": "word",
+      "english": "buy",
+      "chinese": "买",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-ticket"
+      ]
+    },
+    {
+      "id": "v3-w-by",
+      "kind": "word",
+      "english": "by",
+      "chinese": "用；通过（by card 表示用银行卡）",
+      "stage": 2,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-card"
+      ]
+    },
+    {
+      "id": "v3-w-cost",
+      "kind": "word",
+      "english": "cost",
+      "chinese": "花费；价格为",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-price"
+      ]
+    },
+    {
+      "id": "v3-w-could",
+      "kind": "word",
+      "english": "could",
+      "chinese": "可以；能够（用于较礼貌的请求）",
+      "stage": 3,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-water",
+        "v3-e-food",
+        "v3-e-help",
+        "v3-e-ticket",
+        "v3-e-airport",
+        "v3-e-menu",
+        "v3-e-coffee",
+        "v3-e-tea",
+        "v3-e-bill",
+        "v3-e-excuse",
+        "v3-e-welcome",
+        "v3-e-again",
+        "v3-e-slowly",
+        "v3-e-meeting",
+        "v3-e-email"
+      ]
+    },
+    {
+      "id": "v3-w-course",
+      "kind": "word",
+      "english": "course",
+      "chinese": "课程；of course 作为整体表示“当然”",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-ofcourse"
+      ]
+    },
+    {
+      "id": "v3-w-cup",
+      "kind": "word",
+      "english": "cup",
+      "chinese": "杯子；一杯",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-tea"
+      ]
+    },
+    {
+      "id": "v3-w-do",
+      "kind": "word",
+      "english": "do",
+      "chinese": "做；也用于构成问句或否定句",
+      "stage": 2,
+      "free": true,
+      "forms": [
+        "does",
+        "did"
+      ],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-price",
+        "v3-e-room",
+        "v3-e-canhelp"
+      ]
+    },
+    {
+      "id": "v3-w-eat",
+      "kind": "word",
+      "english": "eat",
+      "chinese": "吃",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-food"
+      ]
+    },
+    {
+      "id": "v3-w-for",
+      "kind": "word",
+      "english": "for",
+      "chinese": "为了；供；持续（具体意思看整句）",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-room",
+        "v3-e-thanks",
+        "v3-e-here",
+        "v3-e-check"
+      ]
+    },
+    {
+      "id": "v3-w-get",
+      "kind": "word",
+      "english": "get",
+      "chinese": "得到；get back to you 作为整体表示“回复你”",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-check"
+      ]
+    },
+    {
+      "id": "v3-w-glad",
+      "kind": "word",
+      "english": "glad",
+      "chinese": "高兴的",
+      "stage": 3,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-welcome"
+      ]
+    },
+    {
+      "id": "v3-w-happy",
+      "kind": "word",
+      "english": "happy",
+      "chinese": "开心的；乐意的",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-welcome",
+        "v3-e-ofcourse"
+      ]
+    },
+    {
+      "id": "v3-w-hi",
+      "kind": "word",
+      "english": "hi",
+      "chinese": "你好（简短招呼）",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-hello"
+      ]
+    },
+    {
+      "id": "v3-w-hope",
+      "kind": "word",
+      "english": "hope",
+      "chinese": "希望",
+      "stage": 3,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-here",
+        "v3-e-nice"
+      ]
+    },
+    {
+      "id": "v3-w-if",
+      "kind": "word",
+      "english": "if",
+      "chinese": "如果",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-key"
+      ]
+    },
+    {
+      "id": "v3-w-in",
+      "kind": "word",
+      "english": "in",
+      "chinese": "在……里；check in 表示“办理入住”",
+      "stage": 2,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-checkin"
+      ]
+    },
+    {
+      "id": "v3-w-it",
+      "kind": "word",
+      "english": "it",
+      "chinese": "它；有时用于引出整句的意思",
+      "stage": 2,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-no",
+        "v3-e-again"
+      ]
+    },
+    {
+      "id": "v3-w-let",
+      "kind": "word",
+      "english": "let",
+      "chinese": "让；let us 可用于提出一起做某事的建议",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-key"
+      ]
+    },
+    {
+      "id": "v3-w-may",
+      "kind": "word",
+      "english": "may",
+      "chinese": "可以（用于较礼貌地询问许可）",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-card",
+        "v3-e-yourname",
+        "v3-e-going"
+      ]
+    },
+    {
+      "id": "v3-w-more",
+      "kind": "word",
+      "english": "more",
+      "chinese": "更多；更",
+      "stage": 2,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-slowly"
+      ]
+    },
+    {
+      "id": "v3-w-night",
+      "kind": "word",
+      "english": "night",
+      "chinese": "夜晚；一晚",
+      "stage": 2,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-room"
+      ]
+    },
+    {
+      "id": "v3-w-of",
+      "kind": "word",
+      "english": "of",
+      "chinese": "……的；具体意思看所在短语",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-tea",
+        "v3-e-ofcourse"
+      ]
+    },
+    {
+      "id": "v3-w-one",
+      "kind": "word",
+      "english": "one",
+      "chinese": "一；一个",
+      "stage": 2,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-room"
+      ]
+    },
+    {
+      "id": "v3-w-price",
+      "kind": "word",
+      "english": "price",
+      "chinese": "价格",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-ten"
+      ]
+    },
+    {
+      "id": "v3-w-right",
+      "kind": "word",
+      "english": "right",
+      "chinese": "正好；对的；right now 作为整体表示“此刻”",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-no"
+      ]
+    },
+    {
+      "id": "v3-w-see",
+      "kind": "word",
+      "english": "see",
+      "chinese": "看见；见到",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-menu",
+        "v3-e-nice"
+      ]
+    },
+    {
+      "id": "v3-w-shall",
+      "kind": "word",
+      "english": "shall",
+      "chinese": "在 Shall we …? 中用于提出建议",
+      "stage": 3,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-go"
+      ]
+    },
+    {
+      "id": "v3-w-something",
+      "kind": "word",
+      "english": "something",
+      "chinese": "某些东西；一些事情",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-food"
+      ]
+    },
+    {
+      "id": "v3-w-take",
+      "kind": "word",
+      "english": "take",
+      "chinese": "带；拿",
+      "stage": 2,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-airport"
+      ]
+    },
+    {
+      "id": "v3-w-tell",
+      "kind": "word",
+      "english": "tell",
+      "chinese": "告诉",
+      "stage": 3,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-meeting"
+      ]
+    },
+    {
+      "id": "v3-w-thank",
+      "kind": "word",
+      "english": "thank",
+      "chinese": "感谢；thank you 表示“谢谢你”",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-yes",
+        "v3-e-no",
+        "v3-e-thanks"
+      ]
+    },
+    {
+      "id": "v3-w-the",
+      "kind": "word",
+      "english": "the",
+      "chinese": "指特定的人或事物（定冠词）",
+      "stage": 2,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-hotel",
+        "v3-e-airport",
+        "v3-e-menu",
+        "v3-e-bill",
+        "v3-e-ten",
+        "v3-e-meeting",
+        "v3-e-two",
+        "v3-e-email"
+      ]
+    },
+    {
+      "id": "v3-w-to",
+      "kind": "word",
+      "english": "to",
+      "chinese": "到；向；也可用于引出动词",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-food",
+        "v3-e-airport",
+        "v3-e-checkin",
+        "v3-e-welcome",
+        "v3-e-myname",
+        "v3-e-ofcourse",
+        "v3-e-hello",
+        "v3-e-nice",
+        "v3-e-check"
+      ]
+    },
+    {
+      "id": "v3-w-today",
+      "kind": "word",
+      "english": "today",
+      "chinese": "今天",
+      "stage": 2,
+      "free": false,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-meeting"
+      ]
+    },
+    {
+      "id": "v3-w-very",
+      "kind": "word",
+      "english": "very",
+      "chinese": "很；非常",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-thanks"
+      ]
+    },
+    {
+      "id": "v3-w-welcome",
+      "kind": "word",
+      "english": "welcome",
+      "chinese": "欢迎；you are welcome 作为整体表示“不客气”",
+      "stage": 2,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-welcome"
+      ]
+    },
+    {
+      "id": "v3-w-with",
+      "kind": "word",
+      "english": "with",
+      "chinese": "和……一起；带有",
+      "stage": 3,
+      "free": true,
+      "forms": [],
+      "supportOnly": true,
+      "note": "用于理解已审核例句的辅助词。可以直接查意思，不要求在第一阶段先背完。",
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "reposition",
+      "reason": "在已审核表达中确有用途；词义按相关语境说明，作为后续辅助词，不增加第一阶段的先学要求。",
+      "links": [
+        "v3-e-canhelp"
+      ]
+    },
+    {
+      "id": "v3-w-soccer",
+      "kind": "word",
+      "english": "soccer",
+      "chinese": "足球（美式常用表达）",
+      "stage": 1,
+      "free": false,
+      "forms": [],
+      "review": {
+        "reviewer": "developer-language-review",
+        "status": "self-reviewed; owner teaching acceptance pending",
+        "criteria": [
+          "日常需求优先，未声称词频排名",
+          "逐条检查自然程度和中文意义",
+          "先短后长，保留必要语法",
+          "明确使用语境",
+          "关联已有词义及场景"
+        ]
+      },
+      "decision": "prioritize-replacement",
+      "reason": "第一阶段优先用美式 soccer 清楚表达足球，football 保留用于后续地区差异学习。",
+      "links": [
+        "v3-w-play"
+      ],
+      "supportOnly": false,
+      "note": "play soccer 表示“踢足球”。"
+    }
+  ],
+  "glossary": {
+    "didn't": "did not 的缩写，表示“没有”",
+    "don't": "do not 的缩写，表示“不”",
+    "i'd": "I would 的缩写；本教材 I would like 表示“我想要”",
+    "i'll": "I will 的缩写，表示“我会”",
+    "i'm": "I am 的缩写；具体意思结合整句理解",
+    "it's": "it is 的缩写；具体意思结合整句理解",
+    "let's": "let us 的缩写，表示“让我们……吧”",
+    "today's": "今天的",
+    "what's": "what is 的缩写",
+    "you're": "you are 的缩写；you are welcome 表示“不客气”",
+    "li": "示例人物的姓氏：李"
+  }
+}

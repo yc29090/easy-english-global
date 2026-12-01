@@ -30,7 +30,10 @@
     "ogden:review-export": "node scripts/ogden-readiness.ts --export-review",
     "ogden:coverage": "node scripts/ogden-coverage.ts",
     "ogden:backup-drill": "node scripts/ogden-backup-drill.ts",
-    "ogden:final-audit": "node scripts/ogden-final-audit.ts"
+    "ogden:final-audit": "node scripts/ogden-final-audit.ts",
+    "v3:validate": "node scripts/validate-v3.ts",
+    "test:v3": "node --test tests/v3.test.ts tests/v3-speech.test.js",
+    "test:v3:mobile": "playwright test --config=playwright.v3.config.ts --project=v3-android && playwright test --config=playwright.v3.config.ts --project=v3-iphone"
   },
   "dependencies": {
     "pg": "^8.16.3",

@@ -25,7 +25,14 @@ test('modern 850-word core remains traceable and contains the distinct 18 operat
 test('legacy curriculum, billing, authentication, audio and deployment inputs remain byte-identical',async()=>{
  for(const file of ['data/curriculum.json','src/security.ts','src/config.ts','src/review.ts','src/setup.ts','src/install-content.ts','src/learning-v2.ts','public/playback.js','public/speech-practice.js','public/styles.css','render.yaml','.env.example','scripts/import.ts',...['001_init.sql','002_learning_method.sql','003_curriculum.sql','004_manual_payment.sql','005_manual_payment_safety.sql','006_gmail_oauth.sql','007_learning_v2.sql'].map(x=>'db/'+x)]){
   const baseline=JSON.parse(await readFile(new URL('../docs/ogden/legacy-baseline.json',import.meta.url),'utf8'));
-  const bytes=await readFile(new URL('../'+file,import.meta.url));
+  let bytes=await readFile(new URL('../'+file,import.meta.url));
+  // V3 adds only its isolated access flag; verify every original config byte remains intact.
+  if(file==='src/config.ts'){
+   const source=bytes.toString('utf8');
+   const additions=["import {v3Access,type V3Access} from './v3/access.ts';\n",'v3Access?:V3Access;','v3Access:v3Access(env),'];
+   for(const addition of additions)assert.equal(source.split(addition).length,2,'Expected exactly one additive V3 config hook');
+   bytes=Buffer.from(additions.reduce((text,addition)=>text.replace(addition,''),source));
+  }
   // This explicitly authorized UI change appends styles; the original CSS must stay intact.
   const marker=Buffer.from('\n/* Equal entry points: shared account and membership, independent learning histories. */');
   const boundary=file==='public/styles.css'?bytes.indexOf(marker):-1;
