@@ -55,7 +55,7 @@ jobs:
     needs: test
     # Keep the existing pinned Playwright version on a supported runner image.
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     services:
       postgres:
         image: postgres:16-alpine
@@ -82,6 +82,13 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci
+      - name: Use the official Ubuntu archive for browser system dependencies
+        run: |
+          for source in /etc/apt/sources.list /etc/apt/sources.list.d/ubuntu.sources; do
+            if [ -f "$source" ]; then
+              sudo sed -E -i 's@https?://[a-z0-9.-]+\.ec2\.archive\.ubuntu\.com/ubuntu@https://archive.ubuntu.com/ubuntu@g' "$source"
+            fi
+          done
       - run: npx playwright install --with-deps chromium webkit
       - run: npm run test:mobile
       - run: npm run test:ogden:mobile
