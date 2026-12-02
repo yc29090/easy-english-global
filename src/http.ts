@@ -37,7 +37,13 @@ export function createApplication(pool:ConnectionPool,config:RuntimeConfig,sendR
     if((config.v3Access||'off')==='off')throw new HttpError(404,'3.0尚未启用');
     const client=await pool.connect();try{
      const user=cookie?(await client.query('SELECT u.id,u.role,u.membership,u.trial_until,u.must_change_password,u.disabled FROM sessions s JOIN users u ON u.id=s.user_id WHERE s.token_hash=$1 AND s.expires_at>now()',[digest(cookie)])).rows[0]:null;
-     if(user||config.v3Access!=='public')authorizeV3(user,config.v3Access);
+     const entry=url.pathname==='/v3'||url.pathname==='/v3/';
+     if(entry&&!user&&config.v3Access==='admin'&&['GET','HEAD'].includes(req.method||'')){
+      res.writeHead(302,{Location:'/?version=classic&login=1&next=v3'});res.end();return;
+     }
+     try{if(user||config.v3Access!=='public')authorizeV3(user,config.v3Access);}catch(error){
+      if(entry&&(error as any).status===403){res.writeHead(403,{'Content-Type':'text/html; charset=utf-8'});res.end(req.method==='HEAD'?undefined:'<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/styles.css"><title>3.0管理员测试</title><main><h1>3.0目前仅供管理员测试</h1><p>请使用管理员账号登录。你仍可正常使用1.0和2.0及现有会员权益。</p><p><a href="/?version=classic&page=account">查看账号或切换账号</a></p><p><a href="/">返回学习首页</a></p></main></html>');return;}throw error;
+     }
     }finally{client.release();}
     const files:Record<string,[string,string]>={'/v3':['index.html','text/html; charset=utf-8'],'/v3/':['index.html','text/html; charset=utf-8'],'/v3/guided.js':['guided.js','text/javascript; charset=utf-8'],'/v3/app.js':['app.js','text/javascript; charset=utf-8'],'/v3/speech.js':['speech.js','text/javascript; charset=utf-8'],'/v3/styles.css':['styles.css','text/css; charset=utf-8']};
     const asset=files[url.pathname];if(!asset)throw new HttpError(404,'Not found');if(!['GET','HEAD'].includes(req.method||''))throw new HttpError(405,'Method not allowed');
