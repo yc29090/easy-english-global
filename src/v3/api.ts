@@ -16,10 +16,16 @@ export async function learningV3(c:Input){
  if(method==='GET'&&path==='/api/v3/progress'){
   const progress=(await db.query('SELECT item_id,state,signals,next_review_at,mastery_streak,updated_at FROM v3_progress WHERE user_id=$1',[c.user.id])).rows.filter(p=>itemById.has(p.item_id)&&(entitlement.full||itemById.get(p.item_id)?.free));
   const state=(await db.query('SELECT last_item_id FROM v3_learning_state WHERE user_id=$1',[c.user.id])).rows[0];
-  return {ownerId:c.user.id,progress,lastItemId:state?.last_item_id&&(entitlement.full||itemById.get(state.last_item_id)?.free)?state.last_item_id:null};
+  let saved:any;try{saved=JSON.parse(state?.last_item_id||'null');}catch{/* Legacy plain item IDs remain valid. */}
+  const lastId=saved?.v===1?saved.item_id:state?.last_item_id;
+  const visible=lastId&&itemById.has(lastId)&&(entitlement.full||itemById.get(lastId)?.free);
+  return {ownerId:c.user.id,progress,lastItemId:visible?lastId:null,lastGuided:visible&&saved?.v===1?saved.guided:null};
  }
  if(method==='PUT'&&path==='/api/v3/resume'){
-  allowed(b.item_id);await db.query('INSERT INTO v3_learning_state(user_id,last_item_id) VALUES($1,$2) ON CONFLICT(user_id) DO UPDATE SET last_item_id=$2,updated_at=now()',[c.user.id,b.item_id]);return {ok:true};
+  allowed(b.item_id);
+  if(b.guided!==undefined){requireValue(b.guided&&typeof b.guided.unit==='string'&&Number.isInteger(b.guided.step)&&b.guided.step>=0&&b.guided.step<6&&Number.isInteger(b.guided.index)&&b.guided.index>=0&&b.guided.index<200,'学习位置格式不正确');requireValue(allowed(b.guided.unit).kind==='expression','学习单元格式不正确');}
+  const saved=b.guided?JSON.stringify({v:1,item_id:b.item_id,guided:b.guided}):b.item_id;
+  await db.query('INSERT INTO v3_learning_state(user_id,last_item_id) VALUES($1,$2) ON CONFLICT(user_id) DO UPDATE SET last_item_id=$2,updated_at=now()',[c.user.id,saved]);return {ok:true};
  }
  if(method==='POST'&&path==='/api/v3/attempts'){
   allowed(b.item_id);requireValue(typeof b.request_id==='string'&&/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(b.request_id)&&modes.includes(b.mode)&&typeof b.succeeded==='boolean'&&[1,2,3].includes(b.variant_level??1),'练习结果格式不正确');

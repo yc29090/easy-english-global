@@ -39,7 +39,7 @@ export function createApplication(pool:ConnectionPool,config:RuntimeConfig,sendR
      const user=cookie?(await client.query('SELECT u.id,u.role,u.membership,u.trial_until,u.must_change_password,u.disabled FROM sessions s JOIN users u ON u.id=s.user_id WHERE s.token_hash=$1 AND s.expires_at>now()',[digest(cookie)])).rows[0]:null;
      if(user||config.v3Access!=='public')authorizeV3(user,config.v3Access);
     }finally{client.release();}
-    const files:Record<string,[string,string]>={'/v3':['index.html','text/html; charset=utf-8'],'/v3/':['index.html','text/html; charset=utf-8'],'/v3/app.js':['app.js','text/javascript; charset=utf-8'],'/v3/speech.js':['speech.js','text/javascript; charset=utf-8'],'/v3/styles.css':['styles.css','text/css; charset=utf-8']};
+    const files:Record<string,[string,string]>={'/v3':['index.html','text/html; charset=utf-8'],'/v3/':['index.html','text/html; charset=utf-8'],'/v3/guided.js':['guided.js','text/javascript; charset=utf-8'],'/v3/app.js':['app.js','text/javascript; charset=utf-8'],'/v3/speech.js':['speech.js','text/javascript; charset=utf-8'],'/v3/styles.css':['styles.css','text/css; charset=utf-8']};
     const asset=files[url.pathname];if(!asset)throw new HttpError(404,'Not found');if(!['GET','HEAD'].includes(req.method||''))throw new HttpError(405,'Method not allowed');
     res.setHeader('Content-Type',asset[1]);res.end(req.method==='HEAD'?undefined:await readFile(new URL('../public/v3/'+asset[0],import.meta.url)));return;
    }
