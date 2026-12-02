@@ -17,6 +17,12 @@ test('V3 editorial models are bilingual, canonical, linked and keep complex leve
  for(const item of catalog.items){assert.ok(item.review.reviewer);assert.ok(item.reason);if(item.kind==='expression')assert.ok(item.variants!.every(v=>v.english&&v.chinese));if(item.free&&item.kind==='scene')for(const turn of item.turns!)assert.equal(catalog.items.find(i=>i.id===turn.itemId)?.free,true);}
  const bad=structuredClone(catalog);bad.items[0].links=['nonexistent'];assert.throws(()=>validateV3(bad),/relation/);
 });
+test('V3 reused modern vocabulary includes all 850 core words and 18 operators',async()=>{
+ const core=JSON.parse(await readFile(new URL('../data/ogden/curriculum.json',import.meta.url),'utf8'));
+ const words=new Set(catalog.items.filter(i=>i.kind==='word').map(i=>i.english.toLowerCase()));
+ assert.equal(core.items.filter((i:any)=>i.kind==='word'&&words.has(i.english.toLowerCase())).length,850);
+ for(const word of ['come','get','give','go','keep','let','make','put','seem','take','be','do','have','say','see','send','may','will'])assert.ok(words.has(word));
+});
 test('V3 gates are closed by default and independent from membership levels',()=>{
  assert.equal(v3Access({}),'off');assert.throws(()=>v3Access({V3_ACCESS:'public'}),/owner acceptance/);
  assert.equal(v3Access({V3_ACCESS:'public',V3_RELEASE_ACCEPTED:'true'}),'public');
@@ -49,6 +55,14 @@ test('V3 real DB/HTTP isolation: assets, APIs, idempotency, replay, old records 
   const write=(path:string,user:any,body:any)=>fetch(base+path,{method:'POST',headers:{Origin:base,'Content-Type':'application/json',Cookie:'ee_session='+user.raw},body:JSON.stringify(body)});
   for(const path of ['/v3','/v3/app.js','/v3/speech.js','/v3/styles.css','/api/v3/access','/api/v3/catalog','/api/v3/progress']){assert.equal((await get(path)).status,401,path);for(const user of users.slice(2))assert.equal((await get(path,user)).status,403,path);assert.equal((await get(path,owner)).status,200,path);}
   const login=await write('/api/auth/login',owner,{email:owner.email,password});assert.equal(login.status,200);const newSession=login.headers.get('set-cookie')!.split(';')[0];assert.equal((await fetch(base+'/v3',{headers:{Cookie:newSession}})).status,200);
+  const savedPosition={item_id:'v3-w-want',guided:{unit:'v3-e-water',step:0,index:1}};
+  const putResume=(user:any,body:any)=>fetch(base+'/api/v3/resume',{method:'PUT',headers:{Origin:base,'Content-Type':'application/json',Cookie:'ee_session='+user.raw},body:JSON.stringify(body)});
+  assert.equal((await putResume(owner,savedPosition)).status,200);
+  assert.deepEqual((await(await get('/api/v3/progress',owner)).json()).lastGuided,savedPosition.guided);
+  assert.equal((await(await get('/api/v3/progress',users[1])).json()).lastGuided,null);
+  assert.equal((await putResume(owner,{...savedPosition,guided:{...savedPosition.guided,step:6}})).status,400);
+  assert.equal((await(await get('/api/v3/progress',owner)).json()).progress.length,0);
+  assert.equal((await get('/v3/guided.js',users[2])).status,403);
   const response=await get('/api/v3/catalog',owner);assert.equal((await get('/api/v3/catalog',owner,{'If-None-Match':response.headers.get('etag')})).status,304);
   const attempt={request_id:randomUUID(),item_id:'v3-e-water',mode:'listen',succeeded:true,variant_level:1};
   assert.equal((await write('/api/v3/attempts',users[2],{...attempt,role:'admin'})).status,403);assert.equal((await write('/api/v3/attempts',owner,{...attempt,item_id:material})).status,404);
