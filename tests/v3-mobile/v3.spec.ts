@@ -25,7 +25,7 @@ test('administrator can learn freely, save one canonical record, review early, r
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
 });
 test('anonymous and normal users cannot load V3 HTML, assets or APIs',async({page})=>{
- for(const path of ['/v3','/v3/app.js','/v3/styles.css','/v3/speech.js','/api/v3/catalog','/api/v3/progress'])expect((await page.request.get(path)).status()).toBe(401);
+ for(const path of ['/v3','/v3/app.js','/v3/styles.css','/v3/speech.js','/api/v3/catalog','/api/v3/progress'])expect((await page.request.get(path,{maxRedirects:0})).status()).toBe(path==='/v3'?302:401);
  await login(page,'user');for(const path of ['/v3','/v3/app.js','/v3/styles.css','/v3/speech.js','/api/v3/catalog','/api/v3/access'])expect((await page.request.get(path)).status()).toBe(403);
  expect((await page.request.post('/api/v3/attempts',{headers:{Origin:origin},data:{role:'admin',item_id:'v3-e-water',mode:'express',succeeded:true,request_id:crypto.randomUUID()}})).status()).toBe(403);
 });
@@ -50,4 +50,18 @@ test('guided onboarding saves exact step, hides independent answer and never inh
  await page.getByRole('button',{name:'显示英文参考',exact:true}).click();await expect(page.locator('.lesson-copy[lang="en"]')).toHaveText('I want water.');
  await page.getByRole('button',{name:'还不会说',exact:true}).click();await expect(page.locator('#message')).toContainText('已保存');
  await page.reload();await expect(page.locator('.guided-progress')).toContainText('5/6');await expect(page.locator('[data-progress-label]')).toContainText('待复习');
+});
+
+test('V3 logged-out entry offers existing login and returns administrator to V3',async({page})=>{
+ await page.goto('/v3#new');
+ await expect(page).toHaveURL(/login=1&next=v3/);
+ await expect(page.locator('#auth-form')).toBeVisible();
+ await page.locator('#auth-form input[name="email"]').fill('v3-admin@example.invalid');
+ await page.locator('#auth-form input[name="password"]').fill(password);
+ await page.locator('#auth-form button').click();
+ await expect(page).toHaveURL(/\/v3/);
+ await expect(page.locator('.guided-progress')).toBeVisible();
+ await page.request.post('/api/auth/logout',{headers:{Origin:origin,'Content-Type':'application/json'},data:{}});
+ await login(page,'user');await page.goto('/v3');
+ await expect(page.getByRole('heading',{name:'3.0目前仅供管理员测试'})).toBeVisible();
 });
